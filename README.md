@@ -9,7 +9,7 @@ A clean, responsive loan application form built with **React** and **Tailwind CS
 
 ## 🚀 Getting Started
 
-``bash
+```bash
 # Install dependencies
 npm install
 
