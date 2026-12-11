@@ -18,8 +18,9 @@ npm run dev
 ```
 
 🙌 Credits & Acknowledgments
-Tarmeez Academy ("أكاديمية ترميز") – Built while following the React educational content by Eng. Yarob ("المهندس يعرب").
 
-Tailwind CSS – Used for styling and responsive layout design.
+- Tarmeez Academy ("أكاديمية ترميز") – Built while following the React educational content by Eng. Yarob ("المهندس يعرب").
 
-AI Assistance – Developed with the help of AI tools for debugging, code refinement, and workflow guidance.
+- Tailwind CSS – Used for styling and responsive layout design.
+
+- AI Assistance – Developed with the help of AI tools for debugging, code refinement, and workflow guidance.
