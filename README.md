@@ -15,6 +15,7 @@ npm install
 
 # Run the development server
 npm run dev
+```
 
 🙌 Credits & Acknowledgments
 Tarmeez Academy ("أكاديمية ترميز") – Built while following the React educational content by Eng. Yarob ("المهندس يعرب").
