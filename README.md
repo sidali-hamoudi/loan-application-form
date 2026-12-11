@@ -1,16 +1,24 @@
-# React + Vite
+# Loan Application Form UI
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A clean, responsive loan application form built with **React** and **Tailwind CSS**, featuring real-time input validation and modal confirmation feedback.
 
-Currently, two official plugins are available:
+## 🛠️ Tech Stack
+- **React** (Hooks & State Management)
+- **Tailwind CSS** (Utility-first styling)
+- **Vite** (Development & Build tool)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Getting Started
 
-## React Compiler
+``bash
+# Install dependencies
+npm install
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+# Run the development server
+npm run dev
 
-## Expanding the ESLint configuration
+🙌 Credits & Acknowledgments
+Tarmeez Academy ("أكاديمية ترميز") – Built while following the React educational content by Eng. Yarob ("المهندس يعرب").
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Tailwind CSS – Used for styling and responsive layout design.
+
+AI Assistance – Developed with the help of AI tools for debugging, code refinement, and workflow guidance.
